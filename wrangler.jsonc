@@ -1,0 +1,20 @@
+{
+	"name": "shiyee-login-details",
+	"main": "src/index.js",
+	"compatibility_date": "2025-09-21",
+	// router
+	"routes": [
+		"tunnel.scr-gmis.site/secure*"
+	],
+	// R2 
+	"r2_buckets": [
+		{
+			"binding": "FLAGS_BUCKET",
+			"bucket_name": "flags"
+		}
+		
+			
+			
+		
+	]
+}
